@@ -49,11 +49,11 @@ My goal is to create meaningful, attractive, and professional designs that bring
 I'm always open to creative opportunities and collaborations.
 
 - **Name:** Mimma Akter
-- **Whatsap:** 01735787971
- - **Linkedin:** https://www.linkedin.com/in/mimmaakter4/
+- **WhatsApp:** [01735787971](https://wa.me/8801735787971)
+- **Linkedin:** https://www.linkedin.com/in/mimmaakter4/
 - **Facebook:** https://www.facebook.com/share/1CkiQitycC/
 - **Email:**-  mmiimmakter2005@gmail.com
-- **Location:** Nilphamari Sadar, Bangladesh
+- **Location:** [Nilphamari Sadar, Bangladesh](https://www.google.com/maps/search/?api=1&query=Nilphamari+Sadar+Bangladesh)
 
 ---
 
